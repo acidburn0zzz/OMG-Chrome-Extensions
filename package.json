@@ -35,7 +35,7 @@
     "gulp-webpack": "^1.5.0",
     "isparta": "^3.0.4",
     "isparta-loader": "^0.2.0",
-    "karma": "^0.13.9",
+    "karma": "^6.4.4",
     "karma-chrome-launcher": "^0.2.0",
     "karma-coverage": "^0.5.1",
     "karma-junit-reporter": "^0.3.4",
@@ -48,7 +48,7 @@
     "merge-stream": "^1.0.0",
     "minimist": "^1.2.0",
     "mocha": "^2.3.0",
-    "node-sass": "^3.3.2",
+    "node-sass": "^9.0.0",
     "query-string": "^2.4.1",
     "rewire": "^2.3.4",
     "rewire-webpack": "^1.0.0",
@@ -56,6 +56,6 @@
     "sinon-chai": "^2.8.0",
     "superagent": "^1.3.0",
     "webpack": "^1.12.1",
-    "webpack-dev-server": "^1.10.1"
+    "webpack-dev-server": "^5.2.5"
   }
 }
